@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Study Focus</string>
+    <string name="subtitle">Block distractions. Stay in the zone.</string>
+
+    <!-- Main screen -->
+    <string name="label_minutes">Study minutes</string>
+    <string name="default_minutes">25</string>
+    <string name="hint_minutes">Minutes</string>
+    <string name="default_timer">25:00</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_select_apps">Choose apps to block</string>
+
+    <!-- Permissions -->
+    <string name="permissions_ok">All permissions granted</string>
+    <string name="permissions_needed">Permissions needed — tap here</string>
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_usage">Usage access</string>
+    <string name="perm_accessibility">Accessibility service</string>
+    <string name="hint_restricted">Tip: if Accessibility is greyed out, open Settings → Apps → Study Focus → ⋮ menu → Allow restricted settings, then try again.</string>
+
+    <!-- Toasts -->
+    <string name="toast_invalid_minutes">Enter minutes between 1 and 600</string>
+    <string name="toast_permissions_first">Grant all permissions first</string>
+    <string name="toast_focus_started">Focus mode started</string>
+    <string name="toast_focus_stopped">Focus mode stopped</string>
+    <string name="toast_settings_error">Cannot open settings</string>
+    <string name="session_complete">Session complete</string>
+
+    <!-- Overlay -->
+    <string name="overlay_title">Focus Mode Active</string>
+    <string name="overlay_message">This app is blocked during your study session. Get back to studying!</string>
+    <string name="btn_go_home">Go Home</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Focus mode</string>
+    <string name="notification_channel_description">Shows while a study session is running</string>
+    <string name="notification_title">Focus mode is on</string>
+    <string name="notification_text">Distracting apps are blocked. Keep studying!</string>
+
+    <!-- App picker -->
+    <string name="picker_title">Apps to block</string>
+    <string name="picker_subtitle">Tick the apps you want blocked during focus sessions.</string>
+    <string name="btn_done">Done</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_description">Study Focus uses this service to stop scrolling in blocked apps during focus sessions.</string>
+</resources>
